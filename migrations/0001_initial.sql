@@ -1,0 +1,11 @@
+CREATE TABLE products(id TEXT PRIMARY KEY, name TEXT NOT NULL, category TEXT NOT NULL, tag TEXT NOT NULL DEFAULT '', description TEXT NOT NULL, images TEXT NOT NULL, price INTEGER, active INTEGER NOT NULL DEFAULT 1, position INTEGER NOT NULL DEFAULT 0);
+CREATE TABLE settings(id INTEGER PRIMARY KEY CHECK(id=1), whatsapp TEXT NOT NULL DEFAULT '', instagram TEXT NOT NULL DEFAULT '');
+INSERT INTO settings(id) VALUES(1);
+CREATE TABLE media(id TEXT PRIMARY KEY, mime TEXT NOT NULL, data TEXT NOT NULL);
+CREATE TABLE attempts(ip TEXT PRIMARY KEY, count INTEGER NOT NULL, expires INTEGER NOT NULL);
+CREATE TABLE sessions(id TEXT PRIMARY KEY, expires INTEGER NOT NULL);
+INSERT INTO products(id,name,category,tag,description,images,position) VALUES('ohana','Dupla Ohana','Personagens','Para presentear','Uma dupla cheia de personalidade, inspirada em Stitch e Angel.','["/assets/produto-11.webp", "/assets/produto-08.webp", "/assets/produto-09.webp", "/assets/produto-10.webp", "/assets/produto-12.webp", "/assets/produto-13.webp", "/assets/produto-14.webp"]',0);
+INSERT INTO products(id,name,category,tag,description,images,position) VALUES('gratidao','Caneca Gratidão','Frases','Afeto em detalhes','Uma mensagem de carinho para lembrar o que realmente importa.','["/assets/produto-03.webp", "/assets/produto-04.webp", "/assets/produto-05.webp", "/assets/produto-06.webp", "/assets/produto-07.webp"]',1);
+INSERT INTO products(id,name,category,tag,description,images,position) VALUES('corporativa','Canecas corporativas','Empresas','Sua marca','Uma maneira especial de presentear equipes, clientes e parceiros.','["/assets/produto-01.webp", "/assets/produto-02.webp"]',2);
+INSERT INTO products(id,name,category,tag,description,images,position) VALUES('frozen','Caneca Frozen','Personagens','Mundo mágico','Uma criação temática inspirada no universo de Frozen.','["/assets/produto-15.webp", "/assets/produto-16.webp", "/assets/produto-17.webp"]',3);
+INSERT INTO products(id,name,category,tag,description,images,position) VALUES('verao','Personalizada com fotos','Personalizadas','Única como você','Fotos, frases e lembranças reunidas em uma arte que conta sua história.','["/assets/verao.webp"]',4);
