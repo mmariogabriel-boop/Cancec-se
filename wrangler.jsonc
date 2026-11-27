@@ -1,18 +1,26 @@
 {
-  "name": "cancec-se",
-  "main": "src/worker.js",
-  "compatibility_date": "2026-11-27",
-  "assets": {
-    "directory": "./public",
-    "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
-  },
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "caneco-se-db",
-      "database_id": "COLE_O_ID_AQUI",
-      "migrations_dir": "migrations"
-    }
-  ]
+	"name": "cancec-se",
+	"main": "src/worker.js",
+	"compatibility_date": "2026-11-27",
+	"assets": {
+		"directory": "./public",
+		"binding": "ASSETS",
+		"run_worker_first": [
+			"/api/*"
+		]
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "caneco-se-db",
+			"database_id": "ac112731-77ab-431a-99ab-79d17692500a",
+			"migrations_dir": "migrations"
+		},
+		{
+			"binding": "caneco_se_db",
+			"database_name": "caneco-se-db",
+			"database_id": "ac112731-77ab-431a-99ab-79d17692500a",
+			"remote": true
+		}
+	]
 }
